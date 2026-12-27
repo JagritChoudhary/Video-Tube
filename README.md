@@ -22,7 +22,7 @@ A scalable RESTful backend built with **Node.js, Express, and MongoDB** for a mi
 - **Framework:** Express.js
 - **Database:** MongoDB & Mongoose (with aggregation pipelines)
 - **Authentication:** JSON Web Tokens (JWT) & `bcrypt`
-- **File Handling & Media Storage:** `multer` & `[e.g., Cloudinary / AWS S3]`
+- **File Handling & Media Storage:** `multer` & ` Cloudinary`
 - **Utilities:** `cors`, `cookie-parser`, `dotenv`
 
 ---
@@ -32,7 +32,7 @@ A scalable RESTful backend built with **Node.js, Express, and MongoDB** for a mi
 ### Prerequisites
 - [Node.js](https://nodejs.org/) (v18 or higher)
 - [MongoDB](https://www.mongodb.com/) (local instance or MongoDB Atlas cluster)
-- `[Optional: Cloudinary / S3 account for media uploads]`
+- `[Optional: Cloudinary account for media uploads]`
 
 ### Installation
 
